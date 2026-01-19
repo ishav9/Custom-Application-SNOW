@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7b82525193263210897ef5532bba1015" extends="task" label="Demo Table" max_length="40" name="x_1837843_demoapp_demo_table" type="collection">
+        <element default="Testing for custom applications" function_definition="Testing for custom applications" label="Testing" max_length="40" name="testing" read_only="true" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="testing from backend" max_length="40" name="testing_from_backend" type="string"/>
+    </element>
+</database>
